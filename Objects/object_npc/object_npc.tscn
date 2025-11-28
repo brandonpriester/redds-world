@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b41b5caijl6c5"]
+
+[ext_resource type="Texture2D" uid="uid://bulqnel65igvr" path="res://Sprites/sprite_npc.png" id="1_kl61a"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4tx44"]
+radius = 16.0
+
+[node name="NPC" type="CharacterBody2D"]
+
+[node name="MainSprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_kl61a")
+
+[node name="MainCollision" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_4tx44")

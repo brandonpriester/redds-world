@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmafnguipc5n7"]
+
+[ext_resource type="PackedScene" uid="uid://b41b5caijl6c5" path="res://Objects/object_npc/object_npc.tscn" id="1_4jixj"]
+[ext_resource type="PackedScene" uid="uid://b0ju6sl8py304" path="res://Objects/object_redd/object_redd.tscn" id="2_m86lj"]
+
+[node name="RoomTown" type="Node"]
+
+[node name="NPC" parent="." instance=ExtResource("1_4jixj")]
+position = Vector2(128, 67)
+
+[node name="Redd" parent="." instance=ExtResource("2_m86lj")]
+position = Vector2(345, 305)

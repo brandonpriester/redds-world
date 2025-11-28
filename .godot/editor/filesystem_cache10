@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1764368930
+icon.svg::CompressedTexture2D::1119315084665313458::1764301422::1764368930::1::::<><><>0<>0<>2f39e71175a726128cddeed73c2e3bd9<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Objects/::1764303507
+::res://Objects/object_npc/::1764303679
+object_npc.tscn::PackedScene::4475685367034186694::1764303679::0::1::::<><><>0<>0<><>::uid://bulqnel65igvr::::res://Sprites/sprite_npc.png
+::res://Objects/object_redd/::1764304147
+object_redd.gd::GDScript::557993933118984072::1764303875::0::1::::<>CharacterBody2D<><>0<>0<><>::
+object_redd.tscn::PackedScene::4160991837830371439::1764304147::0::1::::<><><>0<>0<><>::uid://cibvlt0k7cave::::res://Sprites/sprite_redd.png<>uid://h7kcw2riv0p5::::res://Objects/object_redd/object_redd.gd
+::res://Rooms/::1764303836
+room_town.tscn::PackedScene::3229013954053917010::1764303836::0::1::::<><><>0<>0<><>::uid://b41b5caijl6c5::::res://Objects/object_npc/object_npc.tscn<>uid://b0ju6sl8py304::::res://Objects/object_redd/object_redd.tscn
+::res://Sprites/::1764303474
+sprite_npc.png::CompressedTexture2D::3813900627488592819::1764303463::1764368930::1::::<><><>0<>0<>404538ac8d8bdc48d11a25b61c45ed81<>res://.godot/imported/sprite_npc.png-f29591bc0726bb5af985625ac474216e.ctex::
+sprite_redd.png::CompressedTexture2D::5337712231886530014::1764301834::1764368930::1::::<><><>0<>0<>4204097a6c8229215852906a82246c3f<>res://.godot/imported/sprite_redd.png-08dc72e8002140abc938c78fc9dd2bf4.ctex::
